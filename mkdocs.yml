@@ -1,0 +1,11 @@
+site_name: Legal Bookkeeping Online
+site_description: Law firm bookkeeping and IOLTA trust accounting by Marufa Akter. Official site https://legalbookkeeping.online/
+site_author: Marufa Akter
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Official Website: https://legalbookkeeping.online/
+  - Services: https://legalbookkeeping.online/our-services/
+  - Free Legal Calculators: https://legalbookkeeping.online/legal-calculator-and-tools/
+  - Contact: https://legalbookkeeping.online/contact-us/
